@@ -6,7 +6,7 @@
 
 ---
 
-A 273-page treatment of linear regression (Chapters 1–9) that builds from simple linear regression to the full geometric and operator-theoretic perspective, culminating in a view of least squares as orthogonal projection onto the column space of the design matrix. The text develops the linear algebra, multivariate distribution theory, and quadratic form machinery alongside the regression story rather than as separate prerequisites. Inspiration is taken from Axler's _Linear Algebra Done Right_ throughout the exposition.
+A (work in progress) 273-page treatment of linear regression (Chapters 1–9) that builds from simple linear regression to the full geometric and operator-theoretic perspective, culminating in a view of least squares as orthogonal projection onto the column space of the design matrix. The text develops the linear algebra, multivariate distribution theory, and quadratic form machinery alongside the regression story rather than as separate prerequisites. Inspiration is taken from Axler's _Linear Algebra Done Right_ throughout the exposition.
 
 ### What's in it
 
